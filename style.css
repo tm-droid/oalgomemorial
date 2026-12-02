@@ -1,3 +1,19 @@
 #bg-song{
   visibility: hidden;
 }
+
+body {
+    background: url("space.png") no-repeat center center fixed;
+    width: 5000px;
+}
+
+#mateo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+}
+
+h1 {
+    color: white;
+}
